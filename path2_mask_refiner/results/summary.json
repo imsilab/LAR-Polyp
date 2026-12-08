@@ -1,0 +1,167 @@
+{
+ "table": [
+  {
+   "protocol": "teacher",
+   "refiner": "",
+   "frames": 1011,
+   "path2_share": 0.0,
+   "D_all": 0.7267901013585641,
+   "D_pos": 0.7430556310134354,
+   "FP": 0.4625,
+   "vs_teacher": 1.0
+  },
+  {
+   "protocol": "copy1",
+   "refiner": "",
+   "frames": 1011,
+   "path2_share": 0.6726013847675568,
+   "D_all": 0.4735550341343232,
+   "D_pos": 0.4680603002253499,
+   "FP": 0.4625,
+   "vs_teacher": 0.6228396578704022
+  },
+  {
+   "protocol": "copyall",
+   "refiner": "",
+   "frames": 1011,
+   "path2_share": 0.6726013847675568,
+   "D_all": 0.43796621104051375,
+   "D_pos": 0.43048747514711005,
+   "FP": 0.475,
+   "vs_teacher": 0.5827905656089747
+  },
+  {
+   "protocol": "refine1",
+   "refiner": "R_full/refiner_best",
+   "frames": 1011,
+   "path2_share": 0.6726013847675568,
+   "D_all": 0.6416357653068021,
+   "D_pos": 0.654880514205346,
+   "FP": 0.5125,
+   "vs_teacher": 0.8128842950422536
+  },
+  {
+   "protocol": "chain2",
+   "refiner": "R_full/refiner_best",
+   "frames": 1011,
+   "path2_share": 0.41839762611275966,
+   "D_all": 0.6747515967364563,
+   "D_pos": 0.6886937317943689,
+   "FP": 0.4875,
+   "vs_teacher": 0.8814973285293243
+  },
+  {
+   "protocol": "chain3",
+   "refiner": "R_full/refiner_best",
+   "frames": 1011,
+   "path2_share": 0.5390702274975272,
+   "D_all": 0.6503173282839919,
+   "D_pos": 0.66108573458122,
+   "FP": 0.475,
+   "vs_teacher": 0.8393029659755105
+  },
+  {
+   "protocol": "chainall",
+   "refiner": "R_full/refiner_best",
+   "frames": 1011,
+   "path2_share": 0.6726013847675568,
+   "D_all": 0.6305153837701224,
+   "D_pos": 0.641730454341132,
+   "FP": 0.5,
+   "vs_teacher": 0.7990400454875558
+  },
+  {
+   "protocol": "refine1",
+   "refiner": "R_noscore/refiner_best",
+   "frames": 1011,
+   "path2_share": 0.6726013847675568,
+   "D_all": 0.657218154272405,
+   "D_pos": 0.6707277701067685,
+   "FP": 0.5,
+   "vs_teacher": 0.8284360713066055
+  },
+  {
+   "protocol": "chain2",
+   "refiner": "R_noscore/refiner_best",
+   "frames": 1011,
+   "path2_share": 0.41839762611275966,
+   "D_all": 0.685979105026242,
+   "D_pos": 0.6998118960059405,
+   "FP": 0.475,
+   "vs_teacher": 0.8907806731047258
+  },
+  {
+   "protocol": "chain3",
+   "refiner": "R_noscore/refiner_best",
+   "frames": 1011,
+   "path2_share": 0.5390702274975272,
+   "D_all": 0.6643706406330515,
+   "D_pos": 0.6774207493877712,
+   "FP": 0.4875,
+   "vs_teacher": 0.8540860928067177
+  },
+  {
+   "protocol": "chainall",
+   "refiner": "R_noscore/refiner_best",
+   "frames": 1011,
+   "path2_share": 0.6726013847675568,
+   "D_all": 0.6404548265415657,
+   "D_pos": 0.6535980984248366,
+   "FP": 0.5125,
+   "vs_teacher": 0.8099042136602533
+  },
+  {
+   "protocol": "refine1",
+   "refiner": "R_nohr/refiner_best",
+   "frames": 1011,
+   "path2_share": 0.6726013847675568,
+   "D_all": 0.6624420946496175,
+   "D_pos": 0.6753264851673074,
+   "FP": 0.4875,
+   "vs_teacher": 0.8355909052431497
+  },
+  {
+   "protocol": "chain2",
+   "refiner": "R_nohr/refiner_best",
+   "frames": 1011,
+   "path2_share": 0.41839762611275966,
+   "D_all": 0.6855919556851833,
+   "D_pos": 0.699391479267154,
+   "FP": 0.475,
+   "vs_teacher": 0.8941049810964334
+  },
+  {
+   "protocol": "chain3",
+   "refiner": "R_nohr/refiner_best",
+   "frames": 1011,
+   "path2_share": 0.5390702274975272,
+   "D_all": 0.6702450190255774,
+   "D_pos": 0.6837999078784734,
+   "FP": 0.4875,
+   "vs_teacher": 0.8626906700370802
+  },
+  {
+   "protocol": "chainall",
+   "refiner": "R_nohr/refiner_best",
+   "frames": 1011,
+   "path2_share": 0.6726013847675568,
+   "D_all": 0.6458438036163917,
+   "D_pos": 0.6594501454953513,
+   "FP": 0.5125,
+   "vs_teacher": 0.8150416397570919
+  }
+ ],
+ "timing": {
+  "memory_attention_4L+decoder_ms": 13.791653645833334,
+  "refiner[R_full/refiner_best]_ms": 1.441756083170573,
+  "refiner[R_noscore/refiner_best]_ms": 1.4280858357747397,
+  "refiner[R_nohr/refiner_best]_ms": 1.2424971516927084,
+  "calls": 100
+ },
+ "refiners": [
+  "/home/introai24/.asandl/users/yhpark/IEEE-TMI_Experiment/lightweight_ma/outputs/refiner/R_full/refiner_best.pt",
+  "/home/introai24/.asandl/users/yhpark/IEEE-TMI_Experiment/lightweight_ma/outputs/refiner/R_noscore/refiner_best.pt",
+  "/home/introai24/.asandl/users/yhpark/IEEE-TMI_Experiment/lightweight_ma/outputs/refiner/R_nohr/refiner_best.pt"
+ ],
+ "videos": 203
+}

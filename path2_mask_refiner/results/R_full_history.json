@@ -1,0 +1,183 @@
+{
+ "meta": {
+  "args": {
+   "data": "/home/introai24/.asandl/users/yhpark/IEEE-TMI_Experiment/lightweight_ma/data/kd_teacher_train",
+   "score_head": "/home/introai24/.asandl/users/yhpark/IEEE-TMI_Experiment/lightweight_ma/checkpoints/score_head_epoch_024.pt",
+   "medsam2_repo": "/home/introai24/.asandl/users/yhpark/IEEE-TMI_Experiment/lightweight_ma/MedSAM2",
+   "medsam2_checkpoint": "/home/introai24/fig2_work/checkpoints/MedSAM2_latest.pt",
+   "medsam2_config": "configs/sam2.1_hiera_t512.yaml",
+   "width": 64,
+   "use_score": 1,
+   "no_high_res": false,
+   "no_residual": false,
+   "all_tracks": 1,
+   "augment": 1,
+   "max_shift": 6,
+   "w_dice": 1.0,
+   "epochs": 30,
+   "batch_size": 32,
+   "lr": 0.001,
+   "max_videos": 0,
+   "seed": 0,
+   "output_dir": "/home/introai24/.asandl/users/yhpark/IEEE-TMI_Experiment/lightweight_ma/outputs/refiner/R_full"
+  },
+  "params": 125473
+ },
+ "history": [
+  {
+   "epoch": 0,
+   "holdout_dice": 0.29842110158547397,
+   "copy_prev": 0.29842110158547397
+  },
+  {
+   "epoch": 1,
+   "train_loss": 1.1580971360206604,
+   "holdout_dice": 0.2981297734895037
+  },
+  {
+   "epoch": 2,
+   "train_loss": 1.0659170242456288,
+   "holdout_dice": 0.33107900579405924
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.7727147991840656,
+   "holdout_dice": 0.5110969646615164
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.5300296503763933,
+   "holdout_dice": 0.5942641127821049
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.4061144329034365,
+   "holdout_dice": 0.6612397455242711
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.35856453661735244,
+   "holdout_dice": 0.6288702039807484
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.3176347996179874,
+   "holdout_dice": 0.6427164223834774
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.28956064604795895,
+   "holdout_dice": 0.6559200971703605
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.2665877566887782,
+   "holdout_dice": 0.6458559022482382
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.24394946212951954,
+   "holdout_dice": 0.6581679047606088
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.22485404633558714,
+   "holdout_dice": 0.6272076233816675
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.2145946232172159,
+   "holdout_dice": 0.6484321770704963
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.19486904098437383,
+   "holdout_dice": 0.649208545025561
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.18204116041843707,
+   "holdout_dice": 0.6140574448516548
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.17096729335876612,
+   "holdout_dice": 0.6284770144269672
+  },
+  {
+   "epoch": 16,
+   "train_loss": 0.16452685881119508,
+   "holdout_dice": 0.6167711318412187
+  },
+  {
+   "epoch": 17,
+   "train_loss": 0.15247925588717828,
+   "holdout_dice": 0.6153742414184042
+  },
+  {
+   "epoch": 18,
+   "train_loss": 0.14517035759412325,
+   "holdout_dice": 0.6117029343932646
+  },
+  {
+   "epoch": 19,
+   "train_loss": 0.13961992917152552,
+   "holdout_dice": 0.6148697124246022
+  },
+  {
+   "epoch": 20,
+   "train_loss": 0.13144484981894494,
+   "holdout_dice": 0.6150436428652737
+  },
+  {
+   "epoch": 21,
+   "train_loss": 0.1275637875382717,
+   "holdout_dice": 0.6209500827811651
+  },
+  {
+   "epoch": 22,
+   "train_loss": 0.12449554514426452,
+   "holdout_dice": 0.6103171774387437
+  },
+  {
+   "epoch": 23,
+   "train_loss": 0.12132336600468709,
+   "holdout_dice": 0.6027827991565581
+  },
+  {
+   "epoch": 24,
+   "train_loss": 0.1182284730558212,
+   "holdout_dice": 0.6061869477228065
+  },
+  {
+   "epoch": 25,
+   "train_loss": 0.11753299992818099,
+   "holdout_dice": 0.6053291790187156
+  },
+  {
+   "epoch": 26,
+   "train_loss": 0.11574023010639044,
+   "holdout_dice": 0.6084325994327848
+  },
+  {
+   "epoch": 27,
+   "train_loss": 0.11415151598361822,
+   "holdout_dice": 0.6064253405297758
+  },
+  {
+   "epoch": 28,
+   "train_loss": 0.11432394643242542,
+   "holdout_dice": 0.6086574154366309
+  },
+  {
+   "epoch": 29,
+   "train_loss": 0.11235177356463212,
+   "holdout_dice": 0.6087869272967397
+  },
+  {
+   "epoch": 30,
+   "train_loss": 0.11356115856995949,
+   "holdout_dice": 0.6086139731463859
+  }
+ ]
+}
